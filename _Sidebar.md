@@ -1,7 +1,6 @@
 #### [Introduction](https://github.com/LilyStilson/AErender-Launcher/wiki/Introduction)
-- [AErender Launcher](https://github.com/LilyStilson/AErender-Launcher/wiki/Introduction-to-AErender-Launcher)
-- [After Effects Render Engine](https://github.com/LilyStilson/AErender-Launcher/wiki/After-Effects-Render-Engine)
-
+- [Introduction to AErender Launcher](https://github.com/LilyStilson/AErender-Launcher/wiki/Introduction#aerender-launcher)
+- [After Effects Render Engine](https://github.com/LilyStilson/AErender-Launcher/wiki/Introduction#after-effects-render-engine)
 #### User Interface
 - Main Window
 - Settings Window

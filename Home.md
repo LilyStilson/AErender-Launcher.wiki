@@ -11,3 +11,5 @@ Welcome to the AErender-Launcher wiki!
 ### Rendering
 - Preparing Project
 - Rendering with Launcher
+### Contribution
+- Translating Launcher

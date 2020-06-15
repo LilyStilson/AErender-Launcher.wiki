@@ -1,4 +1,4 @@
-Welcome to the AErender-Launcher wiki!
+Welcome to the AErender Launcher wiki!
 
 ## Contents
 ### [Introduction](https://github.com/LilyStilson/AErender-Launcher/wiki/Introduction)
